@@ -1,0 +1,15 @@
+.monitor-types{padding-block:clamp(3rem,7vw,6rem)}
+.monitor-type-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;max-width:72rem;margin:2rem auto 0;padding:0;list-style:none}
+.monitor-type-grid li{background:#fff;border:1px solid #e4dae9;border-radius:1rem}
+
+.monitor-type-grid li,.launch-grid article{display:flex}
+.monitor-card-link{
+  display:flex;flex:1;min-width:0;flex-direction:column;align-items:flex-start;
+  padding:1.25rem 1.4rem;border-radius:inherit;text-decoration:none;
+}
+.monitor-card-link:hover{background:#7951680d}
+.monitor-card-link:focus-visible{outline:2px solid #89503f;outline-offset:2px}
+.monitor-card-title{margin-bottom:.4rem;color:#25203c;font-size:1.05rem;font-weight:700}
+.monitor-card-description{color:#4b465c;line-height:1.6}
+.monitor-card-more{margin-top:auto;padding-top:.85rem;color:#72432d;font-size:.86rem;font-weight:700}
+.monitor-card-link:hover .monitor-card-more,.monitor-card-link:focus-visible .monitor-card-more{text-decoration:underline}
