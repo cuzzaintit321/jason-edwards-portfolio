@@ -1,0 +1,11 @@
+# Jason Paul Edwards
+
+> IT systems, Linux administration and infrastructure.
+
+Professional portfolio covering technical experience,
+education, certifications and infrastructure projects.
+
+## Resources
+
+- [Official portfolio](https://jasonpauledwards.com/)
+- [Sitemap](https://jasonpauledwards.com/sitemap.xml)

@@ -1,0 +1,15 @@
+# BeepNado
+
+> Website uptime monitoring and downtime alerts.
+
+BeepNado helps website owners monitor service availability
+and detect downtime.
+
+## Resources
+
+- [Official website](https://beepnado.com/)
+- [Customer application](https://app.beepnado.com/)
+- [Features, guides and tools sitemap](https://beepnado.com/sitemap.xml)
+
+Consult the official website for current features,
+monitoring limits and subscription pricing.
