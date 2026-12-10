@@ -1,192 +1,192 @@
-<?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://beepnado.com/</loc>
-  </url>
+  <lastmod>2026-12-05</lastmod><image:image><image:loc>https://beepnado.com/static/workspace-preview.webp</image:loc></image:image></url>
   <url>
     <loc>https://beepnado.com/guides/check-website-downtime/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/website-monitoring-for-agencies/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/page-journeys/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/website-keyword-checks/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/json-api-checks/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/ping-tcp-udp/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/dns-certificates-domains/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/scheduled-job-heartbeats/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/outage-alerts/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/incident-investigation/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod><image:image><image:loc>https://beepnado.com/static/workspace-preview.webp</image:loc></image:image></url>
   <url>
     <loc>https://beepnado.com/features/client-status-pages/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/resources/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/guides/monitor-linux-cron/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/guides/monitor-api-endpoints/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/guides/ssl-certificate-expiration/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/guides/website-uptime-sla/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/guides/http-502-503-errors/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/solutions/saas/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/solutions/wordpress/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/solutions/ecommerce/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/solutions/developers/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/free-uptime-monitoring/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/free-status-page/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/compare/uptimerobot/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/compare/better-stack/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/compare/statuscake/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/solutions/agencies/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/cron-generator/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/uptime-calculator/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/downtime-alerts/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/udp-monitoring/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/ping-monitoring/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/port-monitoring/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/incident-investigator/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/tcp-monitoring/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/monitor-website-uptime/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/monitor-cron-jobs/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/http-503-error/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/http-502-error/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/monitor-ssl-certificates/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/create-public-status-page/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/understanding-99-9-uptime/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/monitor-wordpress-websites/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/monitor-rest-apis/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/detect-website-downtime/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/monitor-docker-containers/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/monitor-linux-servers/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/dns-monitoring-explained/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/website-monitoring-for-agencies/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/blog/monitor-website-content-changes/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/linux-server-monitoring/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/docker-monitoring/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/dns-lookup/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/domain-expiration/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/http-status-checker/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/redirect-checker/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/response-time-checker/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/security-headers/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/ssl-checker/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/website-down-checker/</loc>
-  </url>
+  <lastmod>2026-11-19</lastmod></url>
 </urlset>

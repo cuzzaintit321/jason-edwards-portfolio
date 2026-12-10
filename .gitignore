@@ -7,3 +7,8 @@
 *.key
 backups/
 .gitignore.bak
+
+# Historical local backups
+*.bak-*
+*.bak.*
+/beepnado-social-backup-*/
