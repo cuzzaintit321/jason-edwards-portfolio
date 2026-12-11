@@ -1,0 +1,106 @@
+/* BeepNado homepage accessibility improvements */
+
+:root {
+    --muted: #555970;
+}
+
+/* Contrast on light backgrounds */
+.section .kicker,
+.section h2 em,
+.bn-v3-pricing h2 em {
+    color: #b74430;
+}
+
+.trustline {
+    color: #69515f;
+}
+
+.steps > div > span {
+    color: #a63e36;
+}
+
+.nav-menu a:hover {
+    color: #b74430;
+}
+
+/* Preserve bright accents on dark backgrounds */
+.hero .eyebrow,
+.closing .kicker {
+    color: #ffbf82;
+}
+
+/* Larger interactive targets */
+.nav-menu a,
+.launch-status-link,
+.launch-agency a,
+#bn-footer-social a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+}
+
+#site-footer a {
+    padding-block: 5px;
+    line-height: 1.8;
+}
+
+#pricing label {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 6px;
+}
+
+#pricing input[type="radio"] {
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+}
+
+.launch-faq summary {
+    min-height: 44px;
+    align-content: center;
+}
+
+/* Visible keyboard focus on light and dark surfaces */
+:focus-visible {
+    outline: 3px solid #574478;
+    outline-offset: 4px;
+}
+
+.hero :focus-visible,
+.closing :focus-visible {
+    outline-color: #ffcc82;
+}
+
+/* Clearly identifiable inline links */
+.hero-copy p a,
+.launch-status-link,
+.launch-agency a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* FINAL CONTRAST START */
+html body #shell main#public-home > section > div.section-heading > p {
+    color: #344b52 !important;
+}
+
+html body #shell main#public-home section#pricing table th {
+    color: #344b52 !important;
+}
+
+html body #shell footer#site-footer,
+html body #shell footer#site-footer span,
+html body #shell footer#site-footer a,
+html body #shell footer#site-footer #bn-footer-social a {
+    color: #344b52 !important;
+}
+/* FINAL CONTRAST END */

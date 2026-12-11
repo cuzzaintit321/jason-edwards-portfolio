@@ -38,7 +38,7 @@
   <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/resources/</loc>
-  <lastmod>2026-11-19</lastmod></url>
+  <lastmod>2026-12-11</lastmod></url>
   <url>
     <loc>https://beepnado.com/guides/monitor-linux-cron/</loc>
   <lastmod>2026-11-19</lastmod></url>
@@ -86,13 +86,13 @@
   <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/</loc>
-  <lastmod>2026-11-19</lastmod></url>
+  <lastmod>2026-12-11</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/cron-generator/</loc>
-  <lastmod>2026-11-19</lastmod></url>
+  <lastmod>2026-12-11</lastmod></url>
   <url>
     <loc>https://beepnado.com/tools/uptime-calculator/</loc>
-  <lastmod>2026-11-19</lastmod></url>
+  <lastmod>2026-12-11</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/downtime-alerts/</loc>
   <lastmod>2026-11-19</lastmod></url>
@@ -165,28 +165,4 @@
   <url>
     <loc>https://beepnado.com/features/docker-monitoring/</loc>
   <lastmod>2026-11-19</lastmod></url>
-  <url>
-    <loc>https://beepnado.com/tools/dns-lookup/</loc>
-  <lastmod>2026-11-19</lastmod></url>
-  <url>
-    <loc>https://beepnado.com/tools/domain-expiration/</loc>
-  <lastmod>2026-11-19</lastmod></url>
-  <url>
-    <loc>https://beepnado.com/tools/http-status-checker/</loc>
-  <lastmod>2026-11-19</lastmod></url>
-  <url>
-    <loc>https://beepnado.com/tools/redirect-checker/</loc>
-  <lastmod>2026-11-19</lastmod></url>
-  <url>
-    <loc>https://beepnado.com/tools/response-time-checker/</loc>
-  <lastmod>2026-11-19</lastmod></url>
-  <url>
-    <loc>https://beepnado.com/tools/security-headers/</loc>
-  <lastmod>2026-11-19</lastmod></url>
-  <url>
-    <loc>https://beepnado.com/tools/ssl-checker/</loc>
-  <lastmod>2026-11-19</lastmod></url>
-  <url>
-    <loc>https://beepnado.com/tools/website-down-checker/</loc>
-  <lastmod>2026-11-19</lastmod></url>
-</urlset>
+  </urlset>
