@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:ns1="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://beepnado.com/</loc>
-  <lastmod>2026-12-05</lastmod><image:image><image:loc>https://beepnado.com/static/workspace-preview.webp</image:loc></image:image></url>
+  <lastmod>2026-12-05</lastmod><ns1:image><ns1:loc>https://beepnado.com/static/workspace-preview.webp</ns1:loc></ns1:image></url>
   <url>
     <loc>https://beepnado.com/guides/check-website-downtime/</loc>
   <lastmod>2026-11-19</lastmod></url>
@@ -32,7 +32,7 @@
   <lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://beepnado.com/features/incident-investigation/</loc>
-  <lastmod>2026-11-19</lastmod><image:image><image:loc>https://beepnado.com/static/workspace-preview.webp</image:loc></image:image></url>
+  <lastmod>2026-11-19</lastmod><ns1:image><ns1:loc>https://beepnado.com/static/workspace-preview.webp</ns1:loc></ns1:image></url>
   <url>
     <loc>https://beepnado.com/features/client-status-pages/</loc>
   <lastmod>2026-11-19</lastmod></url>
@@ -165,4 +165,4 @@
   <url>
     <loc>https://beepnado.com/features/docker-monitoring/</loc>
   <lastmod>2026-11-19</lastmod></url>
-  </urlset>
+  <url><loc>https://beepnado.com/tools/dns-lookup/</loc></url><url><loc>https://beepnado.com/tools/domain-expiration/</loc></url><url><loc>https://beepnado.com/tools/http-status-checker/</loc></url><url><loc>https://beepnado.com/tools/redirect-checker/</loc></url><url><loc>https://beepnado.com/tools/response-time-checker/</loc></url><url><loc>https://beepnado.com/tools/security-headers/</loc></url><url><loc>https://beepnado.com/tools/ssl-checker/</loc></url><url><loc>https://beepnado.com/tools/website-down-checker/</loc></url></urlset>
