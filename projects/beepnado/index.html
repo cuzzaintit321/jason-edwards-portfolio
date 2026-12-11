@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BeepNado | Jason Paul Edwards</title>
+<meta name="description" content="A self-hosted uptime and infrastructure monitoring platform built with Python, FastAPI, Docker and SQLite.">
+<link rel="canonical" href="https://jasonpauledwards.com/projects/beepnado/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jason Paul Edwards">
+<meta property="og:title" content="BeepNado | Jason Paul Edwards">
+<meta property="og:description" content="A self-hosted uptime and infrastructure monitoring platform built with Python, FastAPI, Docker and SQLite.">
+<meta property="og:url" content="https://jasonpauledwards.com/projects/beepnado/">
+<meta property="og:image" content="https://jasonpauledwards.com/portfolio-cover.png">
+<meta property="og:image:alt" content="Jason Paul Edwards portfolio cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BeepNado | Jason Paul Edwards">
+<meta name="twitter:description" content="A self-hosted uptime and infrastructure monitoring platform built with Python, FastAPI, Docker and SQLite.">
+<meta name="twitter:image" content="https://jasonpauledwards.com/portfolio-cover.png">
+<style>
+:root{--bg:#141817;--panel:#1d2220;--ink:#eeeee5;--muted:#a7ada5;--line:#343c36;--accent:#d6aa7e}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:6px}nav{display:flex;justify-content:space-between;align-items:center;padding:24px 5%;border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}.brand{font-weight:800;letter-spacing:-1px;font-size:23px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:30px;font-size:13px}.navlinks a:hover{color:var(--accent)}main{max-width:1440px;margin:auto}section{padding:90px 6%}.eyebrow{text-transform:uppercase;letter-spacing:2.5px;font-size:11px;color:var(--accent);font-weight:bold;display:flex;align-items:center;gap:12px}.eyebrow:before{content:'';width:25px;height:1px;background:var(--accent)}h1,h2,h3,p{margin:0}h1{font-size:clamp(58px,7.8vw,112px);line-height:1.02;letter-spacing:-6px;font-weight:500;margin:30px 0}h1 em{font-family:Georgia,serif;font-weight:400;color:var(--accent)}.hero{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:6%;min-height:720px;padding-top:75px}.intro{color:var(--muted);max-width:540px;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;justify-content:space-between;gap:30px;align-items:center;padding:13px 21px;border:1px solid var(--line);font-size:13px;transition:.2s}.btn.primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}.btn:hover{transform:translateY(-3px);border-color:var(--accent)}.system{position:relative;border:1px solid var(--line);background:linear-gradient(130deg,#262e27,#171c19);padding:28px;transform:rotate(2deg);box-shadow:20px 30px 70px #0003}.system-top{display:flex;justify-content:space-between;font-family:monospace;font-size:10px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:20px}.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:6px}.monogram{font-family:Georgia,serif;font-size:125px;line-height:1.5;letter-spacing:-10px;text-align:center;color:var(--accent)}.system-row{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-top:1px solid var(--line);font-size:12px}.system-row span{color:var(--muted)}.serial{font:10px monospace;letter-spacing:3px;color:var(--muted);margin-top:22px}.strip{border-block:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);margin:0 6%}.strip div{padding:25px 0}.strip div+div{border-left:1px solid var(--line);padding-left:30px}.strip strong{display:block;font-size:25px;font-weight:400;letter-spacing:-1px}.strip span{color:var(--muted);font-size:12px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:45px}h2{font-size:clamp(35px,4.3vw,57px);font-weight:400;line-height:1.15;letter-spacing:-2px;margin-top:18px}.sectionhead p{max-width:350px;color:var(--muted);font-size:14px}.tabs{display:flex;gap:8px;margin-bottom:32px;flex-wrap:wrap}.tabs button{border:1px solid var(--line);color:var(--muted);background:transparent;padding:9px 18px;cursor:pointer;font-size:12px}.tabs button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{border:1px solid var(--line);padding:30px;transition:.2s;background:var(--panel)}.project:hover{border-color:#798274;transform:translateY(-3px)}.project[hidden]{display:none}.project-top{display:flex;justify-content:space-between;font:11px monospace;color:var(--accent);margin-bottom:32px}h3{font-size:24px;letter-spacing:-.7px;font-weight:400}.project p{color:var(--muted);font-size:14px;margin:12px 0 24px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tags span{font:10px monospace;color:#c0c7bb;border:1px solid var(--line);padding:4px 8px}.textlink{font-size:13px;color:var(--accent);display:inline-block;margin-top:28px;border-bottom:1px solid #d6aa7e55}.expertise{background:#e9e8de;color:#222b23}.expertise .eyebrow{color:#786040}.expertise .eyebrow:before{background:#786040}.expertise .sectionhead p{color:#586052}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:60px}.skillgroup h3{border-bottom:1px solid #bfc4b8;padding-bottom:20px;margin-bottom:22px}.skillgroup p{font-size:14px;color:#586052;margin-bottom:24px}.skillgroup .tags span{color:#34432f;border-color:#bbc2b5}.timeline{display:grid;grid-template-columns:1fr 2fr;gap:60px}.job{padding:25px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:130px 1fr;gap:25px}.job time{color:var(--accent);font:11px monospace;padding-top:6px}.job h3{font-size:20px}.job .company{font-size:13px;margin:5px 0 12px;color:var(--accent)}.job p{font-size:13px;color:var(--muted)}.education{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-bottom:45px}.degree{border-top:1px solid var(--accent);padding-top:24px}.degree small{font:11px monospace;color:var(--accent)}.degree h3{font-size:23px;margin:12px 0}.degree p{color:var(--muted);font-size:13px}.certs{border-top:1px solid var(--line);padding-top:28px;display:grid;grid-template-columns:1fr 2fr;gap:40px}.certs h3{font-size:18px}.certs p{color:var(--muted);font-size:13px;line-height:2}.contact{background:var(--accent);color:var(--bg);display:grid;grid-template-columns:1.3fr 1fr;gap:40px}.contact .eyebrow{color:#53432f}.contact .eyebrow:before{background:#53432f}.contact h2{font-size:clamp(42px,5.5vw,72px)}.contact p{margin-top:22px;max-width:460px;color:#4c463a}.contactlinks{align-self:center}.contactlinks a{display:flex;justify-content:space-between;gap:15px;overflow-wrap:anywhere;padding:17px 0;border-bottom:1px solid #14181744;font-size:15px}footer{display:flex;justify-content:space-between;padding:30px 6%;font-size:11px;color:var(--muted)}@media(max-width:800px){nav{padding:18px 6%}.navlinks{gap:16px}.navlinks a:nth-child(2){display:none}section{padding:60px 6%}.hero{grid-template-columns:1fr;min-height:0;gap:50px}h1{letter-spacing:-3px}.system{max-width:450px;width:100%;margin:0 auto 20px}.monogram{font-size:90px}.sectionhead{display:block}.sectionhead p{margin-top:22px}.twocol,.timeline,.contact,.certs{grid-template-columns:1fr;gap:35px}.education{grid-template-columns:1fr}.strip strong{font-size:20px}.strip div+div{padding-left:15px}.strip span{font-size:10px}.projects{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:10px}footer{gap:20px}.contactlinks a{font-size:13px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.portrait{display:block;width:100%;height:310px;object-fit:cover;object-position:50% 46%;margin:24px 0;filter:saturate(.65)}@media(max-width:800px){.portrait{height:340px}}
+
+.project-detail{max-width:1050px;margin:auto}
+.project-detail h1{font-size:clamp(42px,7vw,84px);letter-spacing:-3px}
+.project-detail h2{font-size:32px;margin-bottom:20px}
+.project-detail p,.project-detail li{color:var(--muted)}
+.project-detail ul{padding-left:22px}
+.project-detail li{margin-bottom:10px}
+.detail-panel{padding:28px;border:1px solid var(--line);background:var(--panel);margin-top:22px}
+.detail-panel h2{margin-top:0}
+.detail-status{font:12px monospace;color:var(--accent);margin-top:18px}
+.project-detail .tags{margin-top:24px}
+.project-detail section{padding:65px 6%}
+.project-detail .detail-panel p{max-width:850px}
+.project-detail .actions{margin-bottom:25px}
+</style>
+</head>
+<body>
+<nav>
+<a class="brand" href="/">JE<span>.</span></a>
+<div class="navlinks">
+<a href="/#work">Selected work</a>
+<a href="/#experience">Experience</a>
+<a href="/#contact">Let's connect ↗</a>
+</div>
+</nav>
+<main class="project-detail">
+<section>
+<a class="textlink" href="/#work">← All projects</a>
+<div class="eyebrow" style="margin-top:35px">Infrastructure / Monitoring</div>
+<h1>BeepNado</h1>
+<p class="intro">A self-hosted uptime and infrastructure monitoring platform built with Python, FastAPI, Docker and SQLite.</p>
+<div class="detail-status">Beta platform</div>
+<div class="tags"><span>Python</span><span>FastAPI</span><span>Docker</span><span>SQLite</span><span>DNS</span><span>TLS</span><span>Linux</span><span>Monitoring</span></div>
+<div class="actions">
+<a class="btn primary" href="https://github.com/cuzzaintit321/beepnado" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a>
+<a class="btn" href="https://beepnado.com/">Visit live website ↗</a>
+</div>
+<article class="detail-panel">
+<h2>Technical architecture</h2>
+<p>Monitoring workers collect endpoint observations and store check history in SQLite. FastAPI provides the monitoring workspace, incident records and public status pages.</p>
+</article>
+<article class="detail-panel">
+<h2>Implemented capabilities</h2>
+<ul><li>HTTP, HTTPS, DNS, SSL, API and network monitoring.</li><li>Incident investigation using recorded failure evidence.</li><li>Public status pages and client-specific reports.</li><li>Linux and Windows infrastructure agent implementations.</li><li>Heartbeat monitoring for scheduled tasks.</li><li>Connectivity guards to reduce false outage alerts.</li></ul>
+</article>
+<article class="detail-panel">
+<h2>Development status and boundaries</h2>
+<p>Independent monitoring requires an off-site worker. Registration, billing and notification delivery depend on deployment configuration. Browser monitoring requires verified network isolation.</p>
+</article>
+<article class="detail-panel">
+<h2>Technical documentation</h2>
+<p>Explore the repository for source code, setup instructions, implementation details and documented verification procedures.</p>
+<a class="textlink" href="https://github.com/cuzzaintit321/beepnado#readme">Read project documentation ↗</a>
+</article>
+<article class="detail-panel">
+<h2>Other projects</h2>
+<div class="actions">
+<a class="btn" href="/projects/reboot-syndicate/">Reboot Syndicate →</a><a class="btn" href="/projects/lead-rescue/">Lead Rescue →</a><a class="btn" href="/projects/docker-deployment-lab/">Docker Deployment Lab →</a><a class="btn" href="/projects/linux-time-machine/">Linux Time Machine →</a><a class="btn" href="/projects/building-brain/">Building Brain →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<span>© 2026 Jason Edwards</span>
+<a href="/#contact">Get in touch ↗</a>
+<a href="/">Portfolio home ↑</a>
+</footer>
+</body>
+</html>
