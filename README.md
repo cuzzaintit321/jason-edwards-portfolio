@@ -51,3 +51,9 @@ All rights reserved unless otherwise stated.
 
 ## Portfolio analytics
 The public portfolio uses optional GA4 (`G-VCZ38BN90D`) after consent. Explicit events: page_view, resume_click, project_click, contact_click. These measure clicks, not completed downloads, contacts, or hiring outcomes. No email/phone values or URL query strings are deliberately sent. Disable Enhanced measurement for this stream to avoid automatic duplicate or sensitive-link events. The installer `python3 install-analytics.py ~/portfolio/site` updates only the portfolio index and two analytics assets, preserving local changes and backing up the original. It does not modify the nested BeepNado website or any private app.
+
+## Commercial Licensing
+
+Original proprietary material is reserved to Jason Paul Edwards. Commercial use, redistribution, resale and white-label licensing require prior written authorization and agreed licensing fees, except where existing licenses, applicable law or GitHub terms permit otherwise. Third-party materials retain their respective licenses.
+
+For pricing and licensing inquiries, visit [jasonpauledwards.com](https://jasonpauledwards.com/). See [LICENSE](LICENSE) for applicable terms.
