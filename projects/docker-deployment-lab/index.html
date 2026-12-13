@@ -51,7 +51,7 @@
 <a class="textlink" href="/#work">← All projects</a>
 <div class="eyebrow" style="margin-top:35px">Linux / Container Infrastructure</div>
 <h1>Docker Deployment Lab</h1>
-<p class="intro">I built a three-container checklist app to reproduce a common outage. The API still responds, but the database is offline. The lab lets me test which health checks catch the problem and verify that records survive recovery.</p>
+<p class="intro">An API can return HTTP 200 while every database-backed request fails. Docker Deployment Lab reproduces that condition with a small operations checklist, a Python service, and PostgreSQL. Each exercise leaves an observable result in the HTTP response or the database.</p>
 <div class="detail-status">Infrastructure lab</div>
 <div class="tags"><span>Linux</span><span>Docker Compose</span><span>PostgreSQL</span><span>Nginx</span><span>Python</span><span>Networking</span><span>Recovery</span><span>CI</span></div>
 <div class="actions">
@@ -59,20 +59,20 @@
 
 </div>
 <article class="detail-panel">
-<h2>Following a request through three containers</h2>
-<p>Nginx serves the checklist and forwards API requests to Python. Only the API joins both the frontend and database networks. PostgreSQL keeps its data in a persistent volume.</p>
+<h2>Tracing the network path</h2>
+<p>Nginx serves the interface and proxies requests to the Python API over a frontend network. The API also joins a private database network, where it can reach PostgreSQL. Nginx has no direct route to the database, and PostgreSQL publishes no host port. The API runs as a non-root user with a read-only container filesystem and dropped Linux capabilities.</p>
 </article>
 <article class="detail-panel">
-<h2>Distinguishing liveness from readiness</h2>
-<p>Stopping PostgreSQL leaves the API’s liveness check at HTTP 200. The readiness check returns 503 because it queries the database. Restarting PostgreSQL lets me verify that the application can read the checklist again.</p>
+<h2>Breaking the database connection</h2>
+<p>Stopping the database container leaves /health/live responding with HTTP 200 because the Python process is still running. The /health/ready endpoint executes a database query and returns HTTP 503 when that dependency fails. After PostgreSQL restarts, the exercise checks readiness again and reads back checklist records from the persistent volume.</p>
 </article>
 <article class="detail-panel">
-<h2>Testing a backup without replacing live data</h2>
-<p>The recovery exercise exports PostgreSQL data and restores it into a separate database. I can inspect the restored records alongside the originals without overwriting the working database.</p>
+<h2>Proving a backup can be restored</h2>
+<p>The lab uses pg_dump to export the database and restores the result into a separate database named operations_restore. That leaves the original checklist available for comparison. A successful restore and a query against the recovered rows provide a stronger test than checking whether a dump file exists.</p>
 </article>
 <article class="detail-panel">
 <h2>Technical documentation</h2>
-<p>The repository includes the Compose configuration, automated HTTP checks, and step-by-step outage and restore exercises.</p>
+<p>The repository includes the Compose topology, automated HTTP tests, and repeatable commands for dependency failure, service recovery, and database restoration.</p>
 <a class="textlink" href="https://github.com/cuzzaintit321/docker-deployment-lab#readme">Read project documentation ↗</a>
 </article>
 <article class="detail-panel">

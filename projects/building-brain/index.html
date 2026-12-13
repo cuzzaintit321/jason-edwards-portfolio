@@ -51,7 +51,7 @@
 <a class="textlink" href="/#work">← All projects</a>
 <div class="eyebrow" style="margin-top:35px">Facilities / Applied AI</div>
 <h1>Building Brain</h1>
-<p class="intro">On a repeat service call, the first thing I want to know is what happened the last time someone worked on the unit. I built Building Brain to keep that history with the equipment, from the original work order to the final repair notes.</p>
+<p class="intro">Two rooftop units can share a manufacturer, sit a few feet apart, and require different repair procedures. Building Brain ties work orders, equipment identifiers, manuals, and completed repairs to the property where the equipment is installed. A technician can follow the same record from a desktop browser to the roof.</p>
 <div class="detail-status">Web app · Android and iOS preview</div>
 <div class="tags"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>React Native</span><span>Expo</span><span>Docker</span></div>
 <div class="actions">
@@ -59,20 +59,20 @@
 
 </div>
 <article class="detail-panel">
-<h2>Following a repair from desk to field</h2>
-<p>In the browser, I can assign a work order to a specific rooftop unit. On a phone, I can check its location and model, add a field note, and close the job. Completing a recurring inspection advances its next due date.</p>
+<h2>One database, two clients</h2>
+<p>The browser and the React Native app use the same FastAPI endpoints over HTTPS. SQLite triggers increment a workspace revision inside each transaction that changes a tracked record. Every five seconds, active clients request that revision. If it has changed, they reload the relevant records. An idle workspace only needs a small revision check.</p>
 </article>
 <article class="detail-panel">
-<h2>Finding the right repair history</h2>
-<p>Selecting a unit gives its model and previous repairs priority in search results. The web app also searches uploaded manuals, field notes, and approved maintenance lessons. Optional AI answers cite the records used.</p>
+<h2>Handling edits from two devices</h2>
+<p>Suppose a work order is open on a phone when someone changes the assignee in the browser. The phone submits a status update with the property ID and the status it last saw. The database updates only the status and completion date, preserving the new assignment. If the status has already changed, the API returns HTTP 409 and asks the client to refresh.</p>
 </article>
 <article class="detail-panel">
-<h2>Keeping two devices in sync</h2>
-<p>The web app and React Native client share a FastAPI service and SQLite database. Both check for changes every five seconds while active. A phone can update an order’s status without overwriting an assignment made in the browser.</p>
+<h2>Retrieving the right repair history</h2>
+<p>The web workspace indexes text from PDFs, Word documents, Markdown, and plain text files. Selecting an asset prioritizes its exact model and associated repairs. Approved lessons, field notes, and completed work orders add property-specific context. Search works locally, with optional AI answers that cite the retrieved excerpts.</p>
 </article>
 <article class="detail-panel">
 <h2>Availability and setup</h2>
-<p>The preview uses one administrator account and requires a connection to the server. Setup covers the web workspace, Android APK, and iOS development build.</p>
+<p>The current preview uses one administrator account. The documentation covers the self-hosted service, Android APK, iOS development build, and a two-device synchronization test.</p>
 <a class="textlink" href="https://github.com/cuzzaintit321/building-brain#readme">Read project documentation ↗</a>
 </article>
 <article class="detail-panel">
