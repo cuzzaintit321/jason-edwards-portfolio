@@ -51,7 +51,7 @@
 <a class="textlink" href="/#work">← All projects</a>
 <div class="eyebrow" style="margin-top:35px">Linux / Backup and Recovery</div>
 <h1>Linux Time Machine</h1>
-<p class="intro">Linux Time Machine gives me one desktop window for preparing a system upgrade or replacing a drive. I can see which filesystems a snapshot covers and when I need a complete disk image.</p>
+<p class="intro">A Btrfs snapshot of the root filesystem can leave a separate boot partition, home subvolume, or data drive untouched. Linux Time Machine makes those boundaries visible before an upgrade and provides a second recovery option for replacing a physical disk.</p>
 <div class="detail-status">Native Linux desktop app</div>
 <div class="tags"><span>Linux</span><span>Python</span><span>Tkinter</span><span>Snapper</span><span>Btrfs</span><span>Polkit</span><span>SHA-256</span></div>
 <div class="actions">
@@ -59,20 +59,20 @@
 
 </div>
 <article class="detail-panel">
-<h2>Before a system upgrade</h2>
-<p>The app lists Snapper profiles alongside mounts outside their coverage. It captures the root filesystem first, then each additional profile. A shared label makes the related snapshots easy to find even when their numbers differ.</p>
+<h2>Mapping snapshot coverage</h2>
+<p>The application compares Snapper profiles with the system mount table and lists other mounts for review. Nested Btrfs subvolumes also need their own profiles. A capture starts with the root filesystem and proceeds through each configured profile. The snapshots have separate sequence numbers, so a shared description ties the set together and makes a partial run easier to identify.</p>
 </article>
 <article class="detail-panel">
-<h2>Returning to an earlier root</h2>
-<p>On compatible Btrfs installations, I can select a root snapshot and confirm its number. The app checks the selection again before Snapper prepares the next boot. Separate home, boot, and data volumes keep their current contents.</p>
+<h2>Preparing a root rollback</h2>
+<p>The Tkinter interface runs under a regular user account. Polkit handles authorization for the system helper, which checks the selected snapshot again and looks for explicit root subvolume settings in the kernel command line and /etc/fstab. On compatible systems, Snapper prepares a writable root for the next boot. Separate volumes remain unchanged, and the operator controls the reboot.</p>
 </article>
 <article class="detail-panel">
-<h2>Before replacing a drive</h2>
-<p>From a rescue environment, the app reads each offline disk in full, including partition tables and boot sectors. It verifies the image size and SHA-256 checksum, then records the source disk in a manifest for use with a separate restore utility.</p>
+<h2>Verifying a disk image byte by byte</h2>
+<p>From rescue media, the helper requests exclusive read-only access to each offline source disk. It streams the disk into a raw image in 8 MiB chunks while computing SHA-256. A second pass reads the saved image and verifies its size and digest. The set keeps an incomplete marker until every image passes.</p>
 </article>
 <article class="detail-panel">
 <h2>Technical documentation</h2>
-<p>The Python and Tkinter app runs under a regular user account. Polkit requests administrator approval for privileged operations.</p>
+<p>The manifest records device paths, capacities, sector information, and checksums. Restoring an image to a replacement drive requires a separate imaging utility.</p>
 <a class="textlink" href="https://github.com/cuzzaintit321/linux-time-machine#readme">Read project documentation ↗</a>
 </article>
 <article class="detail-panel">

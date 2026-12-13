@@ -51,7 +51,7 @@
 <a class="textlink" href="/#work">← All projects</a>
 <div class="eyebrow" style="margin-top:35px">Automation / Communications</div>
 <h1>Lead Rescue</h1>
-<p class="intro">I built Lead Rescue for service businesses that miss calls while they’re out on jobs. A caller’s record shows the original call, the text conversation, and whether the customer has agreed to receive messages.</p>
+<p class="intro">A missed call, a text reply, and a review request can arrive hours or days apart. Lead Rescue keeps those events in a single customer history so a service business can see what happened, who needs a response, and which messages the customer has agreed to receive.</p>
 <div class="detail-status">Development MVP</div>
 <div class="tags"><span>Python</span><span>FastAPI</span><span>Twilio</span><span>Docker</span><span>SQLite</span><span>Webhooks</span><span>Authentication</span></div>
 <div class="actions">
@@ -59,20 +59,20 @@
 
 </div>
 <article class="detail-panel">
-<h2>Following up on a missed call</h2>
-<p>A missed call creates a lead that staff can track through the sales pipeline. They can reply from the conversation history, record how consent was obtained, and send a review request after the job.</p>
+<h2>Processing Twilio webhooks</h2>
+<p>The FastAPI endpoints handle inbound voice and SMS events. In live mode, the service validates the Twilio signature before processing the request. It also checks provider identifiers so a repeated webhook delivery does not turn one customer message into two entries in the conversation history.</p>
 </article>
 <article class="detail-panel">
-<h2>Respecting customer preferences</h2>
-<p>The app checks recorded consent before sending an automated missed-call response. A STOP message records the customer’s opt-out. START clears that opt-out while keeping promotional consent separate.</p>
+<h2>Tracking consent separately from call history</h2>
+<p>A caller’s number tells the application where a message could go. A separate consent record determines whether an automated response is appropriate. Staff can record how consent was obtained and who recorded it. An inbound STOP updates the local opt-out state. START clears that block without automatically granting promotional consent.</p>
 </article>
 <article class="detail-panel">
-<h2>Handling repeat events</h2>
-<p>The FastAPI service checks Twilio webhook signatures and recognizes duplicate events. If Twilio retries a delivery, the same event does not create a second conversation entry. SQLite keeps each business’s records separate.</p>
+<h2>Separating business records</h2>
+<p>Dashboard queries, lead lookups, and conversation records are scoped to the signed-in business. The application uses signed session cookies, salted PBKDF2 password hashes, and session-bound CSRF tokens for forms. A simulation mode lets operators exercise the missed-call workflow and review the resulting records without sending live texts.</p>
 </article>
 <article class="detail-panel">
 <h2>Technical documentation</h2>
-<p>The demo supports simulated calls and texts. Live messaging requires a configured Twilio number, carrier registration, and delivery testing.</p>
+<p>The setup guide covers simulated calls, Twilio configuration, carrier registration considerations, and the delivery tests needed before a live rollout.</p>
 <a class="textlink" href="https://github.com/cuzzaintit321/reboot-lead-rescue#readme">Read project documentation ↗</a>
 </article>
 <article class="detail-panel">

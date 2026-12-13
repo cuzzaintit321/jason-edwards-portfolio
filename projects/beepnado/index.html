@@ -51,7 +51,7 @@
 <a class="textlink" href="/#work">← All projects</a>
 <div class="eyebrow" style="margin-top:35px">Infrastructure / Monitoring</div>
 <h1>BeepNado</h1>
-<p class="intro">When a website goes down, I want to know where the request failed. BeepNado records the results of scheduled checks so I can trace an outage from the first failed lookup or connection through recovery.</p>
+<p class="intro">A request that takes three seconds to resolve a hostname looks very different from one that spends three seconds waiting for an application to respond. BeepNado breaks the request into measurable stages so an investigation can start at the layer where the delay appeared.</p>
 <div class="detail-status">Beta platform</div>
 <div class="tags"><span>Python</span><span>FastAPI</span><span>Docker</span><span>SQLite</span><span>DNS</span><span>TLS</span><span>Linux</span><span>Monitoring</span></div>
 <div class="actions">
@@ -59,20 +59,20 @@
 <a class="btn" href="https://beepnado.com/">Visit live website ↗</a>
 </div>
 <article class="detail-panel">
-<h2>Tracing a slow request</h2>
-<p>The incident investigator breaks a check into DNS lookup, TCP connection, TLS negotiation, and time to first response. Comparing those timings with earlier checks helps isolate where a slowdown began.</p>
+<h2>Inside an HTTPS check</h2>
+<p>The incident investigator records DNS and target validation time, TCP connection time, the TLS handshake, and the wait for the first response bytes. It also tracks elapsed time through receipt of the response headers. Comparing those measurements across checks exposes patterns that disappear inside a single average response time.</p>
 </article>
 <article class="detail-panel">
-<h2>Checking the monitor itself</h2>
-<p>When a monitoring server loses its connection, every site it checks can appear to be down. BeepNado pauses unconfirmed failure counts during a detected interruption. An optional worker on a separate network can provide a second observation.</p>
+<h2>What happens when the monitor loses connectivity?</h2>
+<p>A failed uplink can make dozens of healthy sites look unreachable at once. When BeepNado detects an interruption on the monitoring side, it resets unconfirmed failure streaks. An optional worker on an independent network adds a second vantage point. Heartbeat monitors also get a fresh reporting interval after connectivity returns, so a missed check-in during the interruption does not immediately trigger a false alarm.</p>
 </article>
 <article class="detail-panel">
-<h2>Reporting service reliability</h2>
-<p>Python workers store check results in SQLite. The FastAPI dashboard turns that history into incident timelines, public status pages, and client reports covering seven or 30 days. Heartbeat monitors also flag scheduled jobs that stop reporting.</p>
+<h2>From individual samples to incident history</h2>
+<p>Python workers persist check results in SQLite. FastAPI serves incident timelines, certificate expiration data, public status pages, and client reports. The seven-day and 30-day reports separate confirmed downtime from uncertain observations and calculate response times from successful checks. That distinction matters when a client asks how much downtime the evidence actually supports.</p>
 </article>
 <article class="detail-panel">
 <h2>Technical documentation</h2>
-<p>See how to configure checks, email alerts, and an independent monitoring worker.</p>
+<p>The repository documents worker configuration, heartbeat intervals, notification channels, and the network requirements for independent outage confirmation.</p>
 <a class="textlink" href="https://github.com/cuzzaintit321/beepnado#readme">Read project documentation ↗</a>
 </article>
 <article class="detail-panel">

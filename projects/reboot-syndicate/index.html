@@ -51,7 +51,7 @@
 <a class="textlink" href="/#work">← All projects</a>
 <div class="eyebrow" style="margin-top:35px">Web Infrastructure / Business Systems</div>
 <h1>Reboot Syndicate</h1>
-<p class="intro">Reboot Syndicate is my web design and digital marketing business on Florida’s Space Coast. I built the public site and the private tools I use to manage consultation requests.</p>
+<p class="intro">Reboot Syndicate combines a Space Coast web design and SEO business with the infrastructure that runs it. The same application serves public marketing pages, validates consultation requests, and maintains a private queue of customer inquiries.</p>
 <div class="detail-status">Live website</div>
 <div class="tags"><span>FastAPI</span><span>Jinja2</span><span>SQLite</span><span>Docker</span><span>Caddy</span><span>HTTPS</span><span>SEO</span></div>
 <div class="actions">
@@ -59,20 +59,20 @@
 <a class="btn" href="https://rebootsyndicate.com/">Visit live website ↗</a>
 </div>
 <article class="detail-panel">
-<h2>Helping local businesses find a service</h2>
-<p>A business owner can start with a city, an industry, or a service such as local SEO. I linked those pages so someone researching options can find relevant work, check pricing, and request a consultation.</p>
+<h2>Serving local search pages from one codebase</h2>
+<p>FastAPI routes and shared Jinja templates keep the navigation and page structure consistent across services, industries, and cities. A visitor researching local SEO in Titusville can follow internal links to relevant services, pricing, and consultation options. A shared template change can reach every page that uses it without editing a directory full of individual HTML files.</p>
 </article>
 <article class="detail-panel">
-<h2>Keeping inquiries when email fails</h2>
-<p>FastAPI validates each request and saves it in SQLite before the site tries to send an email alert. If the mail server is unavailable, the inquiry is still waiting in the private admin view.</p>
+<h2>Why the database write comes first</h2>
+<p>An inquiry has two destinations with different failure modes. The business needs a durable record, and the operator needs a notification. The application validates the form and commits the inquiry to SQLite before attempting SMTP delivery. If the mail server times out, the request remains available in the authenticated admin view. A persistent Docker volume keeps those records across container replacements.</p>
 </article>
 <article class="detail-panel">
-<h2>Running the site</h2>
-<p>Jinja templates keep service and location pages consistent. I run the application in Docker behind Caddy, which handles HTTPS. The site also supports Stripe checkout and consent-based analytics.</p>
+<h2>From HTTPS to the application container</h2>
+<p>Caddy terminates TLS and forwards requests to the FastAPI service. Docker Compose defines the application runtime and its storage. That separation gives each part of the request path a clear troubleshooting boundary, from DNS and certificate handling at the public hostname to form processing and persistence inside the application.</p>
 </article>
 <article class="detail-panel">
 <h2>Technical documentation</h2>
-<p>Review the site architecture, inquiry workflow, and deployment instructions.</p>
+<p>The repository covers the routing and template structure, the inquiry workflow, and deployment settings for HTTPS and optional email notifications.</p>
 <a class="textlink" href="https://github.com/cuzzaintit321/reboot-syndicate#readme">Read project documentation ↗</a>
 </article>
 <article class="detail-panel">
