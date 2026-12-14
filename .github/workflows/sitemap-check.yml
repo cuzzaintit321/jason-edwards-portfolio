@@ -1,0 +1,25 @@
+name: Sitemap validation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import pathlib
+          import urllib.parse
+          import xml.etree.ElementTree as ET
+          root = ET.parse('sitemap.xml').getroot()
+          urls = [e.text for e in root.findall('{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+          assert urls and len(urls) == len(set(urls)), 'Empty or duplicate sitemap URLs'
+          for url in urls:
+              u = urllib.parse.urlsplit(url)
+              assert u.scheme == 'https' and u.netloc == 'jasonpauledwards.com' and not u.query and not u.fragment, url
+              p = pathlib.Path(urllib.parse.unquote(u.path).lstrip('/'))
+              assert p.is_file() or (p / 'index.html').is_file(), url
+          print(f'Validated {len(urls)} sitemap URLs')
+          PY
