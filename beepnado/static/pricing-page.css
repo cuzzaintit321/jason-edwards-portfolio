@@ -10,3 +10,6 @@ nav a,footer a{color:white;text-decoration:none}
 .pricing-help{max-width:960px;margin:auto;padding:40px 24px 70px}
 .pricing-help a{color:#9e3927}
 a:focus-visible,input:focus-visible{outline:3px solid #b74430;outline-offset:4px}
+
+.bn-v3-pricing article h2{font-size:26px;margin:0;color:inherit}
+.bn-v3-pricing > h2{font-size:1.25rem;margin:1.2em 0;color:inherit}

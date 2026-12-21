@@ -1,15 +1,45 @@
 # BeepNado
 
-> Website uptime monitoring and downtime alerts.
+> Website uptime monitoring, incident investigation, outage alerts and public status pages. Built by Reboot Syndicate.
 
-BeepNado helps website owners monitor service availability
-and detect downtime.
-
-## Resources
+## Core Pages
 
 - [Official website](https://beepnado.com/)
 - [Customer application](https://app.beepnado.com/)
-- [Features, guides and tools sitemap](https://beepnado.com/sitemap.xml)
+- [Pricing & plans (Free, Pro, Team, Scale)](https://beepnado.com/pricing/)
+- [Free uptime monitoring (up to 50 monitors)](https://beepnado.com/free-uptime-monitoring/)
+- [Free public status pages](https://beepnado.com/free-status-page/)
+- [All resources & guides](https://beepnado.com/resources/)
+- [Blog](https://beepnado.com/blog/)
+- [Free monitoring tools](https://beepnado.com/tools/)
 
-Consult the official website for current features,
-monitoring limits and subscription pricing.
+## Key Features
+
+- [Incident investigation](https://beepnado.com/features/incident-investigation/)
+- [Outage & downtime alerts](https://beepnado.com/features/outage-alerts/)
+- [Client status pages](https://beepnado.com/features/client-status-pages/)
+- [DNS, SSL certificates & domains](https://beepnado.com/features/dns-certificates-domains/)
+- [JSON API checks](https://beepnado.com/features/json-api-checks/)
+- [Website keyword checks](https://beepnado.com/features/website-keyword-checks/)
+- [Page journeys](https://beepnado.com/features/page-journeys/)
+- [Scheduled job heartbeats](https://beepnado.com/features/scheduled-job-heartbeats/)
+- [Ping, TCP & UDP monitoring](https://beepnado.com/features/ping-tcp-udp/)
+- [Linux server monitoring](https://beepnado.com/features/linux-server-monitoring/)
+- [Docker container monitoring](https://beepnado.com/features/docker-monitoring/)
+
+## Free Tools
+
+- [Cron expression generator](https://beepnado.com/tools/cron-generator/)
+- [Uptime SLA calculator](https://beepnado.com/tools/uptime-calculator/)
+
+## Comparisons
+
+- [BeepNado vs. UptimeRobot](https://beepnado.com/compare/uptimerobot/)
+- [BeepNado vs. Better Stack](https://beepnado.com/compare/better-stack/)
+- [BeepNado vs. StatusCake](https://beepnado.com/compare/statuscake/)
+
+## Discovery
+
+- [XML sitemap](https://beepnado.com/sitemap.xml)
+
+Consult the official website for current features, monitoring limits and subscription pricing. Check intervals are targets, not an SLA.

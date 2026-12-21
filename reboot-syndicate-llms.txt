@@ -1,18 +1,44 @@
 # Reboot Syndicate
 
-> Web design, SEO and digital marketing services for
-> businesses on Florida's Space Coast.
+> Web design, local SEO, digital marketing, AI consulting and IT support for small businesses on Florida's Space Coast (Brevard County) and remotely across the United States.
+
+Phone: (321) 291-3097
+
+## Core Pages
+
+- [Official website](https://rebootsyndicate.com/)
+- [All marketing services](https://rebootsyndicate.com/marketing)
+- [Starting prices](https://rebootsyndicate.com/pricing)
+- [Our work & website demos](https://rebootsyndicate.com/work)
+- [Brevard County services](https://rebootsyndicate.com/brevard-county)
+- [Service areas by city](https://rebootsyndicate.com/locations)
+- [Industries we serve](https://rebootsyndicate.com/industries)
+- [Small business marketing guides](https://rebootsyndicate.com/guides)
+- [AI consulting & solutions](https://rebootsyndicate.com/ai-solutions)
+- [Free AI readiness assessment](https://rebootsyndicate.com/ai-readiness)
 
 ## Services
 
-- [Official website](https://rebootsyndicate.com/)
-- [Website design](https://rebootsyndicate.com/marketing/website-design)
-- [Local SEO](https://rebootsyndicate.com/marketing/local-seo)
-- [Google Business Profile](https://rebootsyndicate.com/marketing/google-business-profile)
-- [Social media](https://rebootsyndicate.com/marketing/social-media)
-- [Digital advertising](https://rebootsyndicate.com/marketing/digital-advertising)
-- [Lead automation](https://rebootsyndicate.com/marketing/lead-automation)
-- [Sitemap](https://rebootsyndicate.com/sitemap.xml)
+- [Website design (from $299)](https://rebootsyndicate.com/marketing/website-design)
+- [Google Business Profile (from $99 setup)](https://rebootsyndicate.com/marketing/google-business-profile)
+- [Local SEO (from $249/mo)](https://rebootsyndicate.com/marketing/local-seo)
+- [Social media management (from $299/mo)](https://rebootsyndicate.com/marketing/social-media)
+- [Paid advertising (from $249/mo)](https://rebootsyndicate.com/marketing/digital-advertising)
+- [Reputation management (from $99/mo)](https://rebootsyndicate.com/marketing/reputation-management)
+- [AI & marketing automation (from $299 setup)](https://rebootsyndicate.com/marketing/lead-automation)
+- [E-commerce solutions (from $999)](https://rebootsyndicate.com/marketing/ecommerce)
+- [Branding & design (from $199)](https://rebootsyndicate.com/marketing/branding-design)
+- [Content & copywriting (from $99/article)](https://rebootsyndicate.com/marketing/content-marketing)
+- [Email & SMS marketing (from $149/mo)](https://rebootsyndicate.com/marketing/email-sms)
+- [Analytics & conversion (from $299 setup)](https://rebootsyndicate.com/marketing/analytics-conversion)
+- [Business technology (from $249 setup)](https://rebootsyndicate.com/marketing/business-technology)
+- [AI consulting & solutions (from $149 consultation)](https://rebootsyndicate.com/marketing/ai-consulting)
+- [IT support & repair (from $95/hr remote)](https://rebootsyndicate.com/marketing/it-support)
 
-Consult the official website for current service
-availability and pricing.
+## Discovery & Policies
+
+- [XML sitemap](https://rebootsyndicate.com/sitemap.xml)
+- [Privacy policy](https://rebootsyndicate.com/privacy)
+- [Terms of use](https://rebootsyndicate.com/terms)
+
+Consult the official website for current scope, availability and pricing. Starting prices represent entry points; final quotes are confirmed in writing.

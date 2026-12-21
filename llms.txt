@@ -1,11 +1,23 @@
 # Jason Paul Edwards
 
-> IT systems, Linux administration and infrastructure.
+> IT systems, Linux administration, Docker infrastructure and facilities maintenance portfolio of Jason Paul Edwards (Jason Edwards).
 
-Professional portfolio covering technical experience,
-education, certifications and infrastructure projects.
+20+ years hands-on troubleshooting experience. B.S. Computer Science (University of Phoenix, Cum Laude).
 
-## Resources
+## Projects
+
+- [BeepNado — uptime & infrastructure monitoring](https://jasonpauledwards.com/projects/beepnado/)
+- [Reboot Syndicate — business & marketing platform](https://jasonpauledwards.com/projects/reboot-syndicate/)
+- [Lead Rescue — missed-call lead capture & communication](https://jasonpauledwards.com/projects/lead-rescue/)
+- [Docker Deployment Lab — multi-service Docker Compose](https://jasonpauledwards.com/projects/docker-deployment-lab/)
+- [Linux Time Machine — snapshot & recovery dashboard](https://jasonpauledwards.com/projects/linux-time-machine/)
+- [Building Brain — mobile-first maintenance workspace](https://jasonpauledwards.com/projects/building-brain/)
+
+## Profiles & Resumes
 
 - [Official portfolio](https://jasonpauledwards.com/)
-- [Sitemap](https://jasonpauledwards.com/sitemap.xml)
+- [IT Resume (PDF)](https://jasonpauledwards.com/Jason-Edwards-IT.pdf)
+- [Maintenance Resume (PDF)](https://jasonpauledwards.com/Jason-Edwards-Maintenance.pdf)
+- [GitHub](https://github.com/cuzzaintit321)
+- [LinkedIn](https://www.linkedin.com/in/jasonpauledwards)
+- [XML sitemap](https://jasonpauledwards.com/sitemap.xml)

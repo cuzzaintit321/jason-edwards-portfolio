@@ -1,0 +1,4 @@
+
+.bn-logo,.bn-logo img{display:block;width:164px;max-width:100%;height:auto;flex:none}
+.nav:has(.bn-logo){background:#fff;gap:10px;flex-wrap:wrap;height:auto;min-height:82px}
+@media(max-width:560px){.bn-logo,.bn-logo img{width:128px}.nav:has(.bn-logo){padding:12px 14px}}
