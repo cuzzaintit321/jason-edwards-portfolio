@@ -15,9 +15,11 @@
 
 ## Key Features
 
-- [Incident investigation](https://beepnado.com/features/incident-investigation/)
-- [Outage & downtime alerts](https://beepnado.com/features/outage-alerts/)
-- [Client status pages](https://beepnado.com/features/client-status-pages/)
+- [Website outage troubleshooting guide](https://beepnado.com/features/incident-investigation/)
+- [Incident Investigator (DNS, TLS & HTTP timing evidence)](https://beepnado.com/features/incident-investigator/)
+- [Outage alert channels (email & browser alarms)](https://beepnado.com/features/outage-alerts/)
+- [Downtime alert confirmation, windows & recovery](https://beepnado.com/features/downtime-alerts/)
+- [Client status pages & 30-day reports](https://beepnado.com/features/client-status-pages/)
 - [DNS, SSL certificates & domains](https://beepnado.com/features/dns-certificates-domains/)
 - [JSON API checks](https://beepnado.com/features/json-api-checks/)
 - [Website keyword checks](https://beepnado.com/features/website-keyword-checks/)
@@ -26,6 +28,15 @@
 - [Ping, TCP & UDP monitoring](https://beepnado.com/features/ping-tcp-udp/)
 - [Linux server monitoring](https://beepnado.com/features/linux-server-monitoring/)
 - [Docker container monitoring](https://beepnado.com/features/docker-monitoring/)
+
+## Audiences & Solutions
+
+- [Agency uptime monitoring & client status pages](https://beepnado.com/website-monitoring-for-agencies/)
+- [Agency team workflows & onboarding checklists](https://beepnado.com/solutions/agencies/)
+- [SaaS application & API monitoring](https://beepnado.com/solutions/saas/)
+- [Developer monitoring](https://beepnado.com/solutions/developers/)
+- [WordPress monitoring](https://beepnado.com/solutions/wordpress/)
+- [E-commerce monitoring](https://beepnado.com/solutions/ecommerce/)
 
 ## Free Tools
 
