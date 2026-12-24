@@ -28,6 +28,10 @@ using Docker and Caddy.
 Caddy handles HTTPS and serves the portfolio through
 my custom domain.
 
+The root portfolio uses the Azure Static Web Apps configuration for browser
+security headers and a hash-based Content Security Policy. The nested BeepNado
+site and other applications are not covered by the root route's CSP.
+
 ## Features
 
 - Responsive portfolio website
