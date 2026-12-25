@@ -1,11 +1,23 @@
 # Jason Paul Edwards
 
-> IT systems, Linux administration and infrastructure.
+> IT systems, Linux administration, infrastructure engineering, and facilities maintenance.
 
-Professional portfolio covering technical experience,
-education, certifications and infrastructure projects.
+Professional portfolio covering 14+ years in IT, 20+ years in hands-on maintenance,
+education (B.S. Computer Science, Cum Laude; A.A. Information Technology, Magna Cum Laude),
+certifications, and infrastructure projects.
 
 ## Resources
 
 - [Official portfolio](https://jasonpauledwards.com/)
+- [GitHub profile](https://github.com/cuzzaintit321)
+- [LinkedIn profile](https://www.linkedin.com/in/jasonpauledwards)
+- [IT resume (PDF)](https://jasonpauledwards.com/Jason-Edwards-IT.pdf)
+- [Maintenance resume (PDF)](https://jasonpauledwards.com/Jason-Edwards-Maintenance.pdf)
 - [Sitemap](https://jasonpauledwards.com/sitemap.xml)
+
+## Featured Technical Projects
+
+- [Building Brain](https://jasonpauledwards.com/projects/building-brain/)
+- [Lead Rescue](https://jasonpauledwards.com/projects/lead-rescue/)
+- [Linux Time Machine](https://jasonpauledwards.com/projects/linux-time-machine/)
+- [Docker Deployment Lab](https://jasonpauledwards.com/projects/docker-deployment-lab/)
