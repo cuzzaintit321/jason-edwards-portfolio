@@ -1,6 +1,20 @@
 # Jason Edwards | IT & Linux Portfolio
 
+[![Automated checks](https://github.com/cuzzaintit321/jason-edwards-portfolio/actions/workflows/sitemap-check.yml/badge.svg)](https://github.com/cuzzaintit321/jason-edwards-portfolio/actions/workflows/sitemap-check.yml)
+
 ![Portfolio](portfolio-cover.png)
+
+## Engineering overview
+
+A static engineer portfolio emphasizing systems administration, infrastructure, automation and independent software projects. The source includes search metadata, deployable HTML, downloadable resumes and an opt-in analytics integration; the public site is the presentation layer, not a software backend.
+
+**Source map**
+
+- [`index.html`](index.html) — Portfolio landing page.
+- [`projects`](projects) — Project pages.
+- [`sitemap.xml`](sitemap.xml) — Search discovery.
+- [`portfolio-analytics.js`](portfolio-analytics.js) — Consent-aware analytics.
+- [`install-analytics.py`](install-analytics.py) — Analytics installation utility.
 
 ## About
 
