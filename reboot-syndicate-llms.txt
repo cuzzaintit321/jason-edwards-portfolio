@@ -1,9 +1,8 @@
 # Reboot Syndicate
 
-> Independent web design, local SEO, Google Business Profile management, digital marketing, AI consulting and IT support based on Florida's Space Coast (Brevard County) and serving small businesses remotely across the United States.
+> Web design, local SEO, digital marketing, AI consulting and IT support for small businesses on Florida's Space Coast (Brevard County) and remotely across the United States.
 
 Phone: (321) 291-3097
-Service Area: Titusville, Mims, Cocoa, Rockledge, Melbourne, Palm Bay, Merritt Island, Cocoa Beach, Brevard County / Space Coast (FL), and remote nationwide (US).
 
 ## Core Pages
 
@@ -11,10 +10,10 @@ Service Area: Titusville, Mims, Cocoa, Rockledge, Melbourne, Palm Bay, Merritt I
 - [All marketing services](https://rebootsyndicate.com/marketing)
 - [Starting prices](https://rebootsyndicate.com/pricing)
 - [Our work & website demos](https://rebootsyndicate.com/work)
-- [Brevard County & Space Coast services](https://rebootsyndicate.com/brevard-county)
-- [Service areas by Space Coast city](https://rebootsyndicate.com/locations)
+- [Brevard County services](https://rebootsyndicate.com/brevard-county)
+- [Service areas by city](https://rebootsyndicate.com/locations)
 - [Industries we serve](https://rebootsyndicate.com/industries)
-- [Small business marketing & AI guides](https://rebootsyndicate.com/guides)
+- [Small business marketing guides](https://rebootsyndicate.com/guides)
 - [AI consulting & solutions](https://rebootsyndicate.com/ai-solutions)
 - [Free AI readiness assessment](https://rebootsyndicate.com/ai-readiness)
 
