@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jasonpauledwards.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://jasonpauledwards.com/projects/beepnado/</loc>
@@ -27,5 +27,9 @@
   <url>
     <loc>https://jasonpauledwards.com/projects/building-brain/</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://jasonpauledwards.com/projects/skimforge/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
