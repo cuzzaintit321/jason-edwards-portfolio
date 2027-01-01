@@ -10,6 +10,7 @@
 - [Reboot Syndicate — business & marketing platform](https://jasonpauledwards.com/projects/reboot-syndicate/)
 - [Lead Rescue — missed-call lead capture & communication](https://jasonpauledwards.com/projects/lead-rescue/)
 - [Docker Deployment Lab — multi-service Docker Compose](https://jasonpauledwards.com/projects/docker-deployment-lab/)
+- [Linux Time Machine — Btrfs snapshot & backup app](https://jasonpauledwards.com/projects/linux-time-machine/)
 - [SkimForge — pool service management SaaS](https://jasonpauledwards.com/projects/skimforge/)
 - [Building Brain — mobile-first maintenance workspace](https://jasonpauledwards.com/projects/building-brain/)
 
